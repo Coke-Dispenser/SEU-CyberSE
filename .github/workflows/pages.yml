@@ -1,0 +1,40 @@
+name: 发布课程资料页面
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 获取仓库内容
+        uses: actions/checkout@v6
+      - name: 准备 Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: 更新课程文件目录
+        run: node page/scripts/build-catalog.mjs
+      - name: 配置 GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: 上传页面
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: page
+      - name: 发布页面
+        id: deployment
+        uses: actions/deploy-pages@v4

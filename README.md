@@ -47,15 +47,15 @@ cd SEU-CyberSE
 
 ## 网页导航
 
-静态课程浏览页面位于 `docs/`，首页按课程显示图标，进入课程后按文件夹逐层列出内容。可直接打开 `docs/index.html` 本地预览。
+静态课程浏览页面与维护工具统一位于 `page/`。首页按课程显示图标，进入课程后按文件夹逐层列出内容。可直接打开 `page/index.html` 本地预览。
 
-增删课程资料后，运行以下命令更新文件目录：
+推送到 `main` 后，GitHub Actions 会自动更新文件目录并发布页面。本地预览前，也可以运行以下命令：
 
 ```bash
-node scripts/build-catalog.mjs
+node page/scripts/build-catalog.mjs
 ```
 
-课程名称和图标映射位于 `scripts/courses.json`。目录生成器只读取该列表中的课程文件夹，不会读取仓库外的本地资料。
+课程名称和图标映射位于 `page/scripts/courses.json`。目录生成器只读取该列表中的课程文件夹，不会读取仓库外的本地资料。
 
 ## 历史来源
 

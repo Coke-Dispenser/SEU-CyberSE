@@ -1,8 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const courses = JSON.parse(fs.readFileSync(path.join(root, 'scripts/courses.json'), 'utf8'));
+const scriptRoot = path.dirname(fileURLToPath(import.meta.url));
+const pageRoot = path.resolve(scriptRoot, '..');
+const root = path.resolve(pageRoot, '..');
+const courses = JSON.parse(fs.readFileSync(path.join(scriptRoot, 'courses.json'), 'utf8'));
 const ignored = new Set(['.git', '.gitkeep', '.DS_Store', 'Thumbs.db']);
 function scan(relative) {
   return fs.readdirSync(path.join(root, relative), { withFileTypes: true })
@@ -20,5 +22,5 @@ const catalog = {
   branch: 'main',
   courses: courses.map(({ name, icon }) => ({ name, path: name, type: 'directory', icon, children: scan(name) }))
 };
-fs.writeFileSync(path.join(root, 'docs/catalog.js'), 'window.SEUCatalog = ' + JSON.stringify(catalog).replaceAll('<', '\\u003c') + ';\n');
+fs.writeFileSync(path.join(pageRoot, 'catalog.js'), 'window.SEUCatalog = ' + JSON.stringify(catalog).replaceAll('<', '\\u003c') + ';\n');
 console.log('Built catalog for ' + catalog.courses.length + ' courses.');
