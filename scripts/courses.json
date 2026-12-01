@@ -1,0 +1,107 @@
+[
+  {
+    "name": "C++",
+    "icon": "assets/cpp.png",
+    "concept": "橙色底，白色三个简洁的立体模块彼此嵌合，代表程序构建；绝不使用字母或加号"
+  },
+  {
+    "name": "操作系统",
+    "icon": "assets/operating-systems.png",
+    "concept": "靛蓝底，白色三层简洁的窗口叠放，最前一层只有一个圆点和两条短线，不出现文字"
+  },
+  {
+    "name": "大学物理",
+    "icon": "assets/physics.png",
+    "concept": "紫色底，白色原子核与两条简洁交叉的椭圆轨道"
+  },
+  {
+    "name": "概率论与数理统计",
+    "icon": "assets/probability.png",
+    "concept": "青绿色底，一条白色钟形概率曲线，下方三根简洁柱状条"
+  },
+  {
+    "name": "计算机网络",
+    "icon": "assets/networks.png",
+    "concept": "天蓝色底，三个白色圆形节点以三角形连接，中央一个圆点"
+  },
+  {
+    "name": "计算机组成原理",
+    "icon": "assets/computer-organization.png",
+    "concept": "石墨深蓝底，白色芯片轮廓与四边少量短引脚，中央为空"
+  },
+  {
+    "name": "离散数学",
+    "icon": "assets/discrete-math.png",
+    "concept": "珊瑚橙底，五个白色小圆点构成一个简单的不规则无向图，少量连线"
+  },
+  {
+    "name": "密码学",
+    "icon": "assets/cryptography.png",
+    "concept": "深紫底，一枚简洁的白色钥匙，圆形钥匙柄与两个齿"
+  },
+  {
+    "name": "数据结构",
+    "icon": "assets/data-structures-v1.png",
+    "concept": "蓝底白色二叉树，沿用已确认的样稿"
+  },
+  {
+    "name": "数字电路与系统",
+    "icon": "assets/digital-circuits.png",
+    "concept": "青绿色底，一个白色与门的简洁轮廓，两根输入线与一根输出线，没有文字"
+  },
+  {
+    "name": "数字电路与系统实验",
+    "icon": "assets/digital-circuits-lab.png",
+    "concept": "翠绿色底，白色简洁示波器轮廓，屏幕内一条方波，下方两枚旋钮，无文字"
+  },
+  {
+    "name": "算法分析与设计",
+    "icon": "assets/algorithms.png",
+    "concept": "橙红底，四根从低到高的白色圆角条形，前景一条简洁折线路径表示算法步骤"
+  },
+  {
+    "name": "网络编程",
+    "icon": "assets/network-programming.png",
+    "concept": "青蓝底，左右两枚白色简洁插头相向连接，中间一条短线，无字符"
+  },
+  {
+    "name": "网络工程与组网技术",
+    "icon": "assets/network-engineering.png",
+    "concept": "蓝紫底，一个白色路由器轮廓，顶部两根天线，下方三个简洁端口小点"
+  },
+  {
+    "name": "网络空间安全数学基础",
+    "icon": "assets/security-math.png",
+    "concept": "深蓝底，白色简洁盾牌内三乘三的小圆点阵，用少量点线表示数学格"
+  },
+  {
+    "name": "网络空间安全实验基础",
+    "icon": "assets/security-lab.png",
+    "concept": "青绿底，一枚白色盾牌和中间一条简洁电路连线，连接两个圆形端点"
+  },
+  {
+    "name": "信号与系统",
+    "icon": "assets/signals.png",
+    "concept": "洋红紫底，一条白色流畅正弦波横贯中心，只有一条很淡的水平基线"
+  },
+  {
+    "name": "密码学实验",
+    "icon": "assets/cryptography-lab.png",
+    "concept": "深紫底，一个白色简洁实验烧瓶，烧瓶内一个小钥匙孔"
+  },
+  {
+    "name": "操作系统实验",
+    "icon": "assets/operating-systems-lab.png",
+    "concept": "靛蓝底，一枚白色小齿轮置于简洁窗口轮廓中央"
+  },
+  {
+    "name": "程序语言设计",
+    "icon": "assets/programming-design.png",
+    "concept": "橙色底，一张白色简洁流程图，三个圆角模块竖向连接，中间左右分叉后汇合"
+  },
+  {
+    "name": "计算机组成原理实验",
+    "icon": "assets/computer-organization-lab.png",
+    "concept": "石墨蓝底，一枚白色简洁微芯片，上方斜放一枚白色小扳手，轮廓清楚不拥挤"
+  }
+]

@@ -2,17 +2,35 @@
 
 东南大学网络空间安全专业的课程作业、实验代码、实验报告与课程设计合集。
 
-本仓库由五个课程仓库通过 `git subtree` 合并而来，保留各来源仓库 `main` 分支的提交历史。课程目录名称与本地 SEU 资料目录保持一致，各项目内部文件结构保持不变。
+课程目录名称和分类参考本地 SEU 资料目录。各课程独立使用，请进入对应目录查看说明、实验文档及工程配置。
+
+在线浏览：[课程资料导航](https://coke-dispenser.github.io/SEU-CyberSE/)。
 
 ## 课程导航
 
-| 课程目录 | 主要内容 | 环境与说明 |
-| --- | --- | --- |
-| [密码学实验](密码学实验/) | 密码学实验二，包含前端交互界面与后端密码学算法 | Vue、Node.js；启动方式见课程 README |
-| [数据结构](数据结构/) | 18 个 C++ 作业，覆盖线性表、栈与队列、字符串、矩阵压缩、树、图和排序 | 各作业源文件按需独立编译运行 |
-| [计算机组成原理实验](计算机组成原理实验/) | ALU、总线、寄存器、存储器、数据通路，以及实验报告与模板 | 原项目适配 Quartus II 9.1sp2 Web Edition，请保留内部相对路径 |
-| [程序语言设计](程序语言设计/) | 薪资管理系统课程设计，包含职工工资信息的增删改查等功能 | 原项目使用 Qt 6.5.3、MinGW 64 bit、CMake |
-| [操作系统实验](操作系统实验/) | 双系统安装、CPU 调度、生产者消费者、页面置换算法，以及实验文档 | 按实验选择 Linux 或 Windows 环境；部分结果使用 Python 绘图 |
+| 课程目录 | 当前内容 |
+| --- | --- |
+| [C++](C%2B%2B/) | 暂未收录资料 |
+| [操作系统](%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/) | 暂未收录资料 |
+| [大学物理](%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/) | 暂未收录资料 |
+| [概率论与数理统计](%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/) | 暂未收录资料 |
+| [计算机网络](%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/) | 暂未收录资料 |
+| [计算机组成原理](%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/) | 暂未收录资料 |
+| [离散数学](%E7%A6%BB%E6%95%A3%E6%95%B0%E5%AD%A6/) | 暂未收录资料 |
+| [密码学](%E5%AF%86%E7%A0%81%E5%AD%A6/) | 暂未收录资料 |
+| [数据结构](%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/) | [04_作业](数据结构/04_作业/)：18 份 C++ 课程作业 |
+| [数字电路与系统](%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF%E4%B8%8E%E7%B3%BB%E7%BB%9F/) | 暂未收录资料 |
+| [数字电路与系统实验](%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%AE%9E%E9%AA%8C/) | 暂未收录资料 |
+| [算法分析与设计](%E7%AE%97%E6%B3%95%E5%88%86%E6%9E%90%E4%B8%8E%E8%AE%BE%E8%AE%A1/) | 暂未收录资料 |
+| [网络编程](%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B/) | 暂未收录资料 |
+| [网络工程与组网技术](%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E4%B8%8E%E7%BB%84%E7%BD%91%E6%8A%80%E6%9C%AF/) | 暂未收录资料 |
+| [网络空间安全数学基础](%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%AE%89%E5%85%A8%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80/) | 暂未收录资料 |
+| [网络空间安全实验基础](%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%AE%89%E5%85%A8%E5%AE%9E%E9%AA%8C%E5%9F%BA%E7%A1%80/) | 暂未收录资料 |
+| [信号与系统](%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/) | 暂未收录资料 |
+| [密码学实验](%E5%AF%86%E7%A0%81%E5%AD%A6%E5%AE%9E%E9%AA%8C/) | 密码学实验二，Vue 前端与 Node.js 后端 |
+| [操作系统实验](%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%AE%9E%E9%AA%8C/) | 系统安装、CPU 调度、生产者消费者、页面置换 |
+| [程序语言设计](%E7%A8%8B%E5%BA%8F%E8%AF%AD%E8%A8%80%E8%AE%BE%E8%AE%A1/) | 基于 Qt 的薪资管理系统课程设计 |
+| [计算机组成原理实验](%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86%E5%AE%9E%E9%AA%8C/) | ALU、总线、寄存器、存储器、数据通路与实验报告 |
 
 ## 使用方式
 
@@ -21,18 +39,34 @@ git clone https://github.com/Coke-Dispenser/SEU-CyberSE.git
 cd SEU-CyberSE
 ```
 
-一次克隆即可获得五门课程的资料。各课程独立使用，请进入对应目录查看原有 README、实验文档及工程配置；本仓库没有统一的构建或启动命令。
+- 各课程独立使用，没有统一的构建或启动命令。
+- 数据结构作业集中在 `数据结构/04_作业/`。
+- 计组实验原项目适配 Quartus II 9.1sp2 Web Edition，请保留工程内部的相对路径。
+- 程序语言设计原项目使用 Qt 6.5.3、MinGW 64 bit、CMake。
+- 课程要求和作业内容可能随学年调整，请以当年的课程要求为准。
 
-课程要求和作业内容可能随学年调整，请以当年的课程要求为准。
+## 网页导航
 
-## 合并来源
+静态课程浏览页面位于 `docs/`，首页按课程显示图标，进入课程后按文件夹逐层列出内容。可直接打开 `docs/index.html` 本地预览。
 
-| 当前目录 | 原仓库 |
+增删课程资料后，运行以下命令更新文件目录：
+
+```bash
+node scripts/build-catalog.mjs
+```
+
+课程名称和图标映射位于 `scripts/courses.json`。目录生成器只读取该列表中的课程文件夹，不会读取仓库外的本地资料。
+
+## 历史来源
+
+本仓库通过 `git subtree` 合并以下五个课程仓库，未使用 `--squash`，保留了各来源 `main` 分支的原始提交及作者信息。原独立仓库已删除，提交历史保存在本仓库中。
+
+| 当前目录 | 原仓库名称 |
 | --- | --- |
-| 密码学实验 | [SEU-Cryptography-Experiments](https://github.com/Coke-Dispenser/SEU-Cryptography-Experiments) |
-| 数据结构 | [SEU-DS-Homework](https://github.com/Coke-Dispenser/SEU-DS-Homework) |
-| 计算机组成原理实验 | [SEU-CO-Experiments](https://github.com/Coke-Dispenser/SEU-CO-Experiments) |
-| 程序语言设计 | [SEU-LanguageCourseDesign-SalaryManagementSystem](https://github.com/Coke-Dispenser/SEU-LanguageCourseDesign-SalaryManagementSystem) |
-| 操作系统实验 | [SEU-OS-Homework](https://github.com/Coke-Dispenser/SEU-OS-Homework) |
+| 密码学实验 | `SEU-Cryptography-Experiments` |
+| 数据结构/04_作业 | `SEU-DS-Homework` |
+| 计算机组成原理实验 | `SEU-CO-Experiments` |
+| 程序语言设计 | `SEU-LanguageCourseDesign-SalaryManagementSystem` |
+| 操作系统实验 | `SEU-OS-Homework` |
 
-合并时未使用 `--squash`，原始提交及作者信息保留在 Git 历史中。旧提交中的路径仍为原仓库路径，课程目录前缀从合并提交开始出现。
+旧提交中的路径仍为原仓库路径，课程前缀从合并提交开始出现，数据结构的作业分类从后续目录整理开始出现。

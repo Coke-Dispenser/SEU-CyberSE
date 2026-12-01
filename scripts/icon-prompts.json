@@ -1,0 +1,112 @@
+{
+  "tool": "built-in image_gen",
+  "transparentBackground": true,
+  "styleReference": "docs/assets/data-structures-v1.png",
+  "icons": [
+    {
+      "course": "C++",
+      "file": "docs/assets/cpp.png",
+      "prompt": "Create ONE original standalone course app icon. The attached approved data-structures icon is a STYLE REFERENCE ONLY. Match its Apple system-app style, softly rounded square silhouette, straight-on centered composition, subtle depth and white emblem. Replace its tree symbol with this course symbol and change the background color as specified: 橙色底，白色三个简洁的立体模块彼此嵌合，代表程序构建；绝不使用字母或加号. The subject is C++; DO NOT WRITE ITS NAME. Use only two principal colors, the specified color and white, with subtle tonal gradients. Keep the emblem bold, minimal, beautifully balanced and readable at 64px. No letters, numerals, Chinese characters, words, labels, formula text, watermarks, extra decorative objects, or presentation boards. Only one icon. Truly transparent outside the rounded square, no checkerboard, no outer glow or stray pixels; icon fills 88 percent of a square canvas."
+    },
+    {
+      "course": "操作系统",
+      "file": "docs/assets/operating-systems.png",
+      "prompt": "Create ONE original standalone course app icon. The attached approved data-structures icon is a STYLE REFERENCE ONLY. Match its Apple system-app style, softly rounded square silhouette, straight-on centered composition, subtle depth and white emblem. Replace its tree symbol with this course symbol and change the background color as specified: 靛蓝底，白色三层简洁的窗口叠放，最前一层只有一个圆点和两条短线，不出现文字. The subject is 操作系统; DO NOT WRITE ITS NAME. Use only two principal colors, the specified color and white, with subtle tonal gradients. Keep the emblem bold, minimal, beautifully balanced and readable at 64px. No letters, numerals, Chinese characters, words, labels, formula text, watermarks, extra decorative objects, or presentation boards. Only one icon. Truly transparent outside the rounded square, no checkerboard, no outer glow or stray pixels; icon fills 88 percent of a square canvas."
+    },
+    {
+      "course": "大学物理",
+      "file": "docs/assets/physics.png",
+      "prompt": "Create ONE original standalone course app icon. The attached approved data-structures icon is a STYLE REFERENCE ONLY. Match its Apple system-app style, softly rounded square silhouette, straight-on centered composition, subtle depth and white emblem. Replace its tree symbol with this course symbol and change the background color as specified: 紫色底，白色原子核与两条简洁交叉的椭圆轨道. The subject is 大学物理; DO NOT WRITE ITS NAME. Use only two principal colors, the specified color and white, with subtle tonal gradients. Keep the emblem bold, minimal, beautifully balanced and readable at 64px. No letters, numerals, Chinese characters, words, labels, formula text, watermarks, extra decorative objects, or presentation boards. Only one icon. Truly transparent outside the rounded square, no checkerboard, no outer glow or stray pixels; icon fills 88 percent of a square canvas."
+    },
+    {
+      "course": "概率论与数理统计",
+      "file": "docs/assets/probability.png",
+      "prompt": "Create ONE original standalone course app icon. The attached approved data-structures icon is a STYLE REFERENCE ONLY. Match its Apple system-app style, softly rounded square silhouette, straight-on centered composition, subtle depth and white emblem. Replace its tree symbol with this course symbol and change the background color as specified: 青绿色底，一条白色钟形概率曲线，下方三根简洁柱状条. The subject is 概率论与数理统计; DO NOT WRITE ITS NAME. Use only two principal colors, the specified color and white, with subtle tonal gradients. Keep the emblem bold, minimal, beautifully balanced and readable at 64px. No letters, numerals, Chinese characters, words, labels, formula text, watermarks, extra decorative objects, or presentation boards. Only one icon. Truly transparent outside the rounded square, no checkerboard, no outer glow or stray pixels; icon fills 88 percent of a square canvas."
+    },
+    {
+      "course": "计算机网络",
+      "file": "docs/assets/networks.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE, not the required subject. Match its Apple system-app aesthetic, softly rounded square, straight-on centered composition, subtle depth, blue-white style replaced by the specified color. New emblem and color: 天蓝色底，三个白色圆形节点以三角形连接，中央一个圆点. The subject is 计算机网络; NEVER WRITE ITS NAME. Only two principal colors: specified hue and white, subtle tonal gradient, minimal bold balanced emblem readable at 64px. No text, characters, letters, numerals, watermarks or extra objects. Single rounded-square icon on truly transparent exterior, occupying 88 percent of square image. Ignore and REMOVE all edge speckles/noise visible in the reference; make the exterior completely clean and transparent, crisp antialiased silhouette without glow."
+    },
+    {
+      "course": "计算机组成原理",
+      "file": "docs/assets/computer-organization.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE, not the required subject. Match its Apple system-app aesthetic, softly rounded square, straight-on centered composition, subtle depth, blue-white style replaced by the specified color. New emblem and color: 石墨深蓝底，白色芯片轮廓与四边少量短引脚，中央为空. The subject is 计算机组成原理; NEVER WRITE ITS NAME. Only two principal colors: specified hue and white, subtle tonal gradient, minimal bold balanced emblem readable at 64px. No text, characters, letters, numerals, watermarks or extra objects. Single rounded-square icon on truly transparent exterior, occupying 88 percent of square image. Ignore and REMOVE all edge speckles/noise visible in the reference; make the exterior completely clean and transparent, crisp antialiased silhouette without glow."
+    },
+    {
+      "course": "离散数学",
+      "file": "docs/assets/discrete-math.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE, not the required subject. Match its Apple system-app aesthetic, softly rounded square, straight-on centered composition, subtle depth, blue-white style replaced by the specified color. New emblem and color: 珊瑚橙底，五个白色小圆点构成一个简单的不规则无向图，少量连线. The subject is 离散数学; NEVER WRITE ITS NAME. Only two principal colors: specified hue and white, subtle tonal gradient, minimal bold balanced emblem readable at 64px. No text, characters, letters, numerals, watermarks or extra objects. Single rounded-square icon on truly transparent exterior, occupying 88 percent of square image. Ignore and REMOVE all edge speckles/noise visible in the reference; make the exterior completely clean and transparent, crisp antialiased silhouette without glow."
+    },
+    {
+      "course": "密码学",
+      "file": "docs/assets/cryptography.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE, not the required subject. Match its Apple system-app aesthetic, softly rounded square, straight-on centered composition, subtle depth, blue-white style replaced by the specified color. New emblem and color: 深紫底，一枚简洁的白色钥匙，圆形钥匙柄与两个齿. The subject is 密码学; NEVER WRITE ITS NAME. Only two principal colors: specified hue and white, subtle tonal gradient, minimal bold balanced emblem readable at 64px. No text, characters, letters, numerals, watermarks or extra objects. Single rounded-square icon on truly transparent exterior, occupying 88 percent of square image. Ignore and REMOVE all edge speckles/noise visible in the reference; make the exterior completely clean and transparent, crisp antialiased silhouette without glow."
+    },
+    {
+      "course": "数据结构",
+      "file": "docs/assets/data-structures-v1.png",
+      "prompt": "Use case: logo-brand. Create exactly ONE original app icon, a style sample for a university course archive website, representing DATA STRUCTURES through a very simple balanced binary tree. No text whatsoever. Apple macOS / iOS built-in app icon aesthetic: polished, restrained, clear silhouette and beautiful proportions, a softly rounded square (continuous squircle corners), rich blue subtly graduated surface and a luminous matte white central emblem. The emblem is a symmetric binary tree made of seven small solid rounded-square nodes arranged as 1 root, 2 middle nodes, 4 leaf nodes, connected by clean short slender white branching lines; the silhouette must read instantly at 64px. Two principal colors only: blue and white, with slight tonal shading within those colors. Almost flat, very subtle depth, clean gentle highlights, no elaborate glass effects, no intricate details, no large shadows. Centered straight-on orthographic view, square image, the squircle occupies approximately 88 percent of canvas width, balanced interior padding. The outside of the squircle is truly transparent, not a checkerboard or a colored page. Do not draw a device, desktop, presentation board, icon grid, label, numeral, letter, Chinese character, logo, watermark, plus signs, or any extra object. Output the single standalone icon only."
+    },
+    {
+      "course": "数字电路与系统",
+      "file": "docs/assets/digital-circuits.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE, not the required subject. Match its Apple system-app aesthetic, softly rounded square, straight-on centered composition, subtle depth, blue-white style replaced by the specified color. New emblem and color: 青绿色底，一个白色与门的简洁轮廓，两根输入线与一根输出线，没有文字. The subject is 数字电路与系统; NEVER WRITE ITS NAME. Only two principal colors: specified hue and white, subtle tonal gradient, minimal bold balanced emblem readable at 64px. No text, characters, letters, numerals, watermarks or extra objects. Single rounded-square icon on truly transparent exterior, occupying 88 percent of square image. Ignore and REMOVE all edge speckles/noise visible in the reference; make the exterior completely clean and transparent, crisp antialiased silhouette without glow."
+    },
+    {
+      "course": "算法分析与设计",
+      "file": "docs/assets/algorithms.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE only. Match its polished Apple system-app aesthetic, softly rounded square silhouette, straight-on centered composition, subtle depth and luminous white emblem. New subject emblem and color: 橙红底，四根从低到高的白色圆角条形，前景一条简洁折线路径表示算法步骤. The subject is 算法分析与设计; DO NOT WRITE THIS NAME OR ANY TEXT. Two main colors only: specified hue and white, subtle tonal gradients. Minimal bold emblem with ample padding, instantly readable at 64px. No letters, numerals, characters, words, watermarks, labels, extra symbols or presentation boards. Truly transparent outside the tile. Ignore all noise and speckles outside the reference tile; output a completely clean transparent exterior with crisp edges, no outer glow. Single icon fills about 88 percent of a square image."
+    },
+    {
+      "course": "网络编程",
+      "file": "docs/assets/network-programming.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE only. Match its polished Apple system-app aesthetic, softly rounded square silhouette, straight-on centered composition, subtle depth and luminous white emblem. New subject emblem and color: 青蓝底，左右两枚白色简洁插头相向连接，中间一条短线，无字符. The subject is 网络编程; DO NOT WRITE THIS NAME OR ANY TEXT. Two main colors only: specified hue and white, subtle tonal gradients. Minimal bold emblem with ample padding, instantly readable at 64px. No letters, numerals, characters, words, watermarks, labels, extra symbols or presentation boards. Truly transparent outside the tile. Ignore all noise and speckles outside the reference tile; output a completely clean transparent exterior with crisp edges, no outer glow. Single icon fills about 88 percent of a square image."
+    },
+    {
+      "course": "网络工程与组网技术",
+      "file": "docs/assets/network-engineering.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE only. Match its polished Apple system-app aesthetic, softly rounded square silhouette, straight-on centered composition, subtle depth and luminous white emblem. New subject emblem and color: 蓝紫底，一个白色路由器轮廓，顶部两根天线，下方三个简洁端口小点. The subject is 网络工程与组网技术; DO NOT WRITE THIS NAME OR ANY TEXT. Two main colors only: specified hue and white, subtle tonal gradients. Minimal bold emblem with ample padding, instantly readable at 64px. No letters, numerals, characters, words, watermarks, labels, extra symbols or presentation boards. Truly transparent outside the tile. Ignore all noise and speckles outside the reference tile; output a completely clean transparent exterior with crisp edges, no outer glow. Single icon fills about 88 percent of a square image."
+    },
+    {
+      "course": "网络空间安全数学基础",
+      "file": "docs/assets/security-math.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE only. Match its polished Apple system-app aesthetic, softly rounded square silhouette, straight-on centered composition, subtle depth and luminous white emblem. New subject emblem and color: 深蓝底，白色简洁盾牌内三乘三的小圆点阵，用少量点线表示数学格. The subject is 网络空间安全数学基础; DO NOT WRITE THIS NAME OR ANY TEXT. Two main colors only: specified hue and white, subtle tonal gradients. Minimal bold emblem with ample padding, instantly readable at 64px. No letters, numerals, characters, words, watermarks, labels, extra symbols or presentation boards. Truly transparent outside the tile. Ignore all noise and speckles outside the reference tile; output a completely clean transparent exterior with crisp edges, no outer glow. Single icon fills about 88 percent of a square image."
+    },
+    {
+      "course": "网络空间安全实验基础",
+      "file": "docs/assets/security-lab.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE only. Match its polished Apple system-app aesthetic, softly rounded square silhouette, straight-on centered composition, subtle depth and luminous white emblem. New subject emblem and color: 青绿底，一枚白色盾牌和中间一条简洁电路连线，连接两个圆形端点. The subject is 网络空间安全实验基础; DO NOT WRITE THIS NAME OR ANY TEXT. Two main colors only: specified hue and white, subtle tonal gradients. Minimal bold emblem with ample padding, instantly readable at 64px. No letters, numerals, characters, words, watermarks, labels, extra symbols or presentation boards. Truly transparent outside the tile. Ignore all noise and speckles outside the reference tile; output a completely clean transparent exterior with crisp edges, no outer glow. Single icon fills about 88 percent of a square image."
+    },
+    {
+      "course": "信号与系统",
+      "file": "docs/assets/signals.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE only. Match its polished Apple system-app aesthetic, softly rounded square silhouette, straight-on centered composition, subtle depth and luminous white emblem. New subject emblem and color: 洋红紫底，一条白色流畅正弦波横贯中心，只有一条很淡的水平基线. The subject is 信号与系统; DO NOT WRITE THIS NAME OR ANY TEXT. Two main colors only: specified hue and white, subtle tonal gradients. Minimal bold emblem with ample padding, instantly readable at 64px. No letters, numerals, characters, words, watermarks, labels, extra symbols or presentation boards. Truly transparent outside the tile. Ignore all noise and speckles outside the reference tile; output a completely clean transparent exterior with crisp edges, no outer glow. Single icon fills about 88 percent of a square image."
+    },
+    {
+      "course": "密码学实验",
+      "file": "docs/assets/cryptography-lab.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE only. Match its polished Apple system-app aesthetic, softly rounded square silhouette, straight-on centered composition, subtle depth and luminous white emblem. New subject emblem and color: 深紫底，一个白色简洁实验烧瓶，烧瓶内一个小钥匙孔. The subject is 密码学实验; DO NOT WRITE THIS NAME OR ANY TEXT. Two main colors only: specified hue and white, subtle tonal gradients. Minimal bold emblem with ample padding, instantly readable at 64px. No letters, numerals, characters, words, watermarks, labels, extra symbols or presentation boards. Truly transparent outside the tile. Ignore all noise and speckles outside the reference tile; output a completely clean transparent exterior with crisp edges, no outer glow. Single icon fills about 88 percent of a square image."
+    },
+    {
+      "course": "操作系统实验",
+      "file": "docs/assets/operating-systems-lab.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE only. Match its polished Apple system-app aesthetic, softly rounded square silhouette, straight-on centered composition, subtle depth and luminous white emblem. New subject emblem and color: 靛蓝底，一枚白色小齿轮置于简洁窗口轮廓中央. The subject is 操作系统实验; DO NOT WRITE THIS NAME OR ANY TEXT. Two main colors only: specified hue and white, subtle tonal gradients. Minimal bold emblem with ample padding, instantly readable at 64px. No letters, numerals, characters, words, watermarks, labels, extra symbols or presentation boards. Truly transparent outside the tile. Ignore all noise and speckles outside the reference tile; output a completely clean transparent exterior with crisp edges, no outer glow. Single icon fills about 88 percent of a square image."
+    },
+    {
+      "course": "程序语言设计",
+      "file": "docs/assets/programming-design.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE only. Match its polished Apple system-app aesthetic, softly rounded square silhouette, straight-on centered composition, subtle depth and luminous white emblem. New subject emblem and color: 橙色底，一张白色简洁流程图，三个圆角模块竖向连接，中间左右分叉后汇合. The subject is 程序语言设计; DO NOT WRITE THIS NAME OR ANY TEXT. Two main colors only: specified hue and white, subtle tonal gradients. Minimal bold emblem with ample padding, instantly readable at 64px. No letters, numerals, characters, words, watermarks, labels, extra symbols or presentation boards. Truly transparent outside the tile. Ignore all noise and speckles outside the reference tile; output a completely clean transparent exterior with crisp edges, no outer glow. Single icon fills about 88 percent of a square image."
+    },
+    {
+      "course": "计算机组成原理实验",
+      "file": "docs/assets/computer-organization-lab.png",
+      "prompt": "Create ONE original standalone course app icon. Attached image is the approved STYLE REFERENCE only. Match its polished Apple system-app aesthetic, softly rounded square silhouette, straight-on centered composition, subtle depth and luminous white emblem. New subject emblem and color: 石墨蓝底，一枚白色简洁微芯片，上方斜放一枚白色小扳手，轮廓清楚不拥挤. The subject is 计算机组成原理实验; DO NOT WRITE THIS NAME OR ANY TEXT. Two main colors only: specified hue and white, subtle tonal gradients. Minimal bold emblem with ample padding, instantly readable at 64px. No letters, numerals, characters, words, watermarks, labels, extra symbols or presentation boards. Truly transparent outside the tile. Ignore all noise and speckles outside the reference tile; output a completely clean transparent exterior with crisp edges, no outer glow. Single icon fills about 88 percent of a square image."
+    },
+    {
+      "course": "数字电路与系统实验",
+      "file": "docs/assets/digital-circuits-lab.png",
+      "prompt": "Create ONE original standalone course app icon for DIGITAL CIRCUITS LABORATORY. The attached green logic-gate course icon is a STYLE REFERENCE only. Match its Apple system-app aesthetic, softly rounded square silhouette, straight-on centered composition, subtle depth, luminous white symbol and simple proportions. Use a slightly darker jade / emerald green gradient tile with a minimal WHITE OSCILLOSCOPE: a small rounded rectangular screen showing a single clean square-wave trace (one high step and one low step), and exactly two small circular control knobs below the screen. Only these elements. No symbols that resemble letters. Two principal colors only: emerald green and white with subtle tonal gradients. Bold simple emblem, generous padding, readable at 64 pixels, no intricate details, no extra objects. Absolutely NO TEXT, letters, numbers, Chinese characters, labels, legends, logos, watermarks or presentation board. Single icon fills 88 percent of a square canvas. Background outside the tile must be truly transparent and clean, without glow, stray pixels or edge speckles."
+    }
+  ]
+}
