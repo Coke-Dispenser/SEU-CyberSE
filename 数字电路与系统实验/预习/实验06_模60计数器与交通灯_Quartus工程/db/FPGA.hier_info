@@ -1,0 +1,389 @@
+|upgraded_traffic_light
+NS_LB <= light:inst5.NS_LB
+cp => mod5:inst1.cp
+cp => FSM:inst4.cp
+cp => mod60:inst.cp
+NS_LC <= light:inst5.NS_LC
+NS_LD <= light:inst5.NS_LD
+NS_LA <= light:inst5.NS_LA
+NS_HA <= light:inst5.NS_HA
+NS_HB <= light:inst5.NS_HB
+NS_HC <= light:inst5.NS_HC
+EW_LA <= light:inst5.EW_LA
+EW_LB <= light:inst5.EW_LB
+EW_LC <= light:inst5.EW_LC
+EW_LD <= light:inst5.EW_LD
+EW_HA <= light:inst5.EW_HA
+EW_HB <= light:inst5.EW_HB
+EW_HC <= light:inst5.EW_HC
+EW_Green <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+EW_Red <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+EW_Yellow <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+NS_Yellow <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+NSR <= FSM:inst4.EW
+EWR <= FSM:inst4.NS
+
+
+|upgraded_traffic_light|light:inst5
+LA => LessThan0.IN8
+LA => Add0.IN8
+LA => Add2.IN8
+LA => ew_units_out.DATAB
+LB => LessThan0.IN7
+LB => Add0.IN7
+LB => Add2.IN7
+LB => ns_units_out.DATAB
+LC => LessThan0.IN6
+LC => Add0.IN6
+LC => Add2.IN6
+LC => ns_units_out.DATAB
+LD => LessThan0.IN5
+LD => Add0.IN5
+LD => Add2.IN5
+LD => ns_units_out.DATAB
+HA => Add1.IN6
+HA => red_60_tens[0].DATAA
+HA => ns_tens_out.DATAB
+HB => Add1.IN5
+HB => red_60_tens[1].DATAA
+HB => ns_tens_out.DATAB
+HC => Add1.IN4
+HC => red_60_tens[2].DATAA
+HC => ns_tens_out.DATAB
+QA => ew_units_out.DATAB
+QB => ns_units_out.DATAB
+QC => ns_units_out.DATAB
+EN_60 => ns_tens_out.OUTPUTSELECT
+EN_60 => ns_tens_out.OUTPUTSELECT
+EN_60 => ns_tens_out.OUTPUTSELECT
+EN_60 => ns_units_out.OUTPUTSELECT
+EN_60 => ns_units_out.OUTPUTSELECT
+EN_60 => ns_units_out.OUTPUTSELECT
+EN_60 => ew_units_out.OUTPUTSELECT
+EN_60 => ew_units_out.OUTPUTSELECT
+EN_60 => ns_tens_out.OUTPUTSELECT
+EN_60 => ns_tens_out.OUTPUTSELECT
+EN_60 => ns_tens_out.OUTPUTSELECT
+EN_60 => ns_units_out.OUTPUTSELECT
+EN_60 => ns_units_out.OUTPUTSELECT
+EN_60 => ns_units_out.OUTPUTSELECT
+EN_5 => ew_units_out.OUTPUTSELECT
+EN_5 => ns_units_out.OUTPUTSELECT
+EN_5 => ns_units_out.OUTPUTSELECT
+NS => ns_tens_out.OUTPUTSELECT
+NS => ns_tens_out.OUTPUTSELECT
+NS => ns_tens_out.OUTPUTSELECT
+NS => ns_units_out.OUTPUTSELECT
+NS => ns_units_out.OUTPUTSELECT
+NS => ns_units_out.OUTPUTSELECT
+NS => ns_units_out.OUTPUTSELECT
+NS => ew_tens_out.OUTPUTSELECT
+NS => ew_tens_out.OUTPUTSELECT
+NS => ew_tens_out.OUTPUTSELECT
+NS => ew_units_out.OUTPUTSELECT
+NS => ew_units_out.OUTPUTSELECT
+NS => ew_units_out.OUTPUTSELECT
+NS => ew_units_out.OUTPUTSELECT
+EW => ew_tens_out.OUTPUTSELECT
+EW => ew_tens_out.OUTPUTSELECT
+EW => ew_tens_out.OUTPUTSELECT
+EW => ew_units_out.OUTPUTSELECT
+EW => ew_units_out.OUTPUTSELECT
+EW => ew_units_out.OUTPUTSELECT
+EW => ew_units_out.OUTPUTSELECT
+EW => ns_tens_out.OUTPUTSELECT
+EW => ns_tens_out.OUTPUTSELECT
+EW => ns_tens_out.OUTPUTSELECT
+EW => ns_units_out.OUTPUTSELECT
+EW => ns_units_out.OUTPUTSELECT
+EW => ns_units_out.OUTPUTSELECT
+EW => ns_units_out.OUTPUTSELECT
+NS_LB <= ns_units_out.DB_MAX_OUTPUT_PORT_TYPE
+NS_LC <= ns_units_out.DB_MAX_OUTPUT_PORT_TYPE
+NS_LD <= ns_units_out.DB_MAX_OUTPUT_PORT_TYPE
+NS_HA <= ns_tens_out.DB_MAX_OUTPUT_PORT_TYPE
+NS_HB <= ns_tens_out.DB_MAX_OUTPUT_PORT_TYPE
+NS_HC <= ns_tens_out.DB_MAX_OUTPUT_PORT_TYPE
+EW_LA <= ew_units_out.DB_MAX_OUTPUT_PORT_TYPE
+EW_LB <= ew_units_out.DB_MAX_OUTPUT_PORT_TYPE
+EW_LC <= ew_units_out.DB_MAX_OUTPUT_PORT_TYPE
+EW_LD <= ew_units_out.DB_MAX_OUTPUT_PORT_TYPE
+EW_HA <= ew_tens_out.DB_MAX_OUTPUT_PORT_TYPE
+EW_HB <= ew_tens_out.DB_MAX_OUTPUT_PORT_TYPE
+EW_HC <= ew_tens_out.DB_MAX_OUTPUT_PORT_TYPE
+NS_LA <= ns_units_out.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|upgraded_traffic_light|converter:inst2
+convert_LA <= inst.DB_MAX_OUTPUT_PORT_TYPE
+LA => inst.IN0
+convert_LB <= LB.DB_MAX_OUTPUT_PORT_TYPE
+LB => convert_LB.DATAIN
+LB => inst15.IN0
+LB => inst16.IN0
+convert_LC <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+LC => inst15.IN1
+LC => inst16.IN1
+convert_LD <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+LD => inst16.IN2
+convert_HA <= inst17.DB_MAX_OUTPUT_PORT_TYPE
+HA => inst17.IN0
+convert_HB <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+HB => inst4.IN0
+HB => inst3.IN1
+HC => inst18.IN0
+HC => inst3.IN0
+convert_HC <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|upgraded_traffic_light|mod60:inst
+LA <= mod10:inst.QA
+EN => mod10:inst.EN
+cp => mod10:inst.cp
+cp => mod6:inst2.cp
+LB <= mod10:inst.QB
+LC <= mod10:inst.QC
+LD <= mod10:inst.QD
+HA <= mod6:inst2.QA
+HB <= mod6:inst2.QB
+HC <= mod6:inst2.QC
+CO <= mod6:inst2.CO
+
+
+|upgraded_traffic_light|mod60:inst|mod10:inst
+QA <= 74161:inst.QA
+cp => 74161:inst.CLK
+EN => 74161:inst.ENP
+EN => 74161:inst.ENT
+QB <= 74161:inst.QB
+QC <= 74161:inst.QC
+QD <= 74161:inst.QD
+CO <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|upgraded_traffic_light|mod60:inst|mod10:inst|74161:inst
+clk => f74161:sub.clk
+ldn => f74161:sub.ldn
+clrn => f74161:sub.clrn
+enp => f74161:sub.enp
+ent => f74161:sub.ent
+d => f74161:sub.d
+c => f74161:sub.c
+b => f74161:sub.b
+a => f74161:sub.a
+qd <= f74161:sub.qd
+qc <= f74161:sub.qc
+qb <= f74161:sub.qb
+qa <= f74161:sub.qa
+rco <= f74161:sub.rco
+
+
+|upgraded_traffic_light|mod60:inst|mod10:inst|74161:inst|f74161:sub
+RCO <= 105.DB_MAX_OUTPUT_PORT_TYPE
+CLRN => 110.ACLR
+CLRN => 99.ACLR
+CLRN => 87.ACLR
+CLRN => 9.ACLR
+CLK => 110.CLK
+CLK => 99.CLK
+CLK => 87.CLK
+CLK => 9.CLK
+D => 113.IN0
+LDN => 117.IN0
+LDN => 77.IN1
+LDN => 86.IN1
+LDN => 98.IN1
+LDN => 108.IN1
+ENP => 106.IN0
+ENP => 96.IN0
+ENP => 89.IN0
+ENP => 79.IN0
+C => 101.IN0
+B => 91.IN0
+A => 76.IN0
+ENT => 82.DATAIN
+QD <= 110.DB_MAX_OUTPUT_PORT_TYPE
+QC <= 99.DB_MAX_OUTPUT_PORT_TYPE
+QB <= 87.DB_MAX_OUTPUT_PORT_TYPE
+QA <= 9.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|upgraded_traffic_light|mod60:inst|mod6:inst2
+QA <= 74161:inst.QA
+cp => 74161:inst.CLK
+EN => 74161:inst.ENP
+EN => inst5.IN2
+EN => 74161:inst.ENT
+QB <= 74161:inst.QB
+QC <= 74161:inst.QC
+CO <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|upgraded_traffic_light|mod60:inst|mod6:inst2|74161:inst
+clk => f74161:sub.clk
+ldn => f74161:sub.ldn
+clrn => f74161:sub.clrn
+enp => f74161:sub.enp
+ent => f74161:sub.ent
+d => f74161:sub.d
+c => f74161:sub.c
+b => f74161:sub.b
+a => f74161:sub.a
+qd <= f74161:sub.qd
+qc <= f74161:sub.qc
+qb <= f74161:sub.qb
+qa <= f74161:sub.qa
+rco <= f74161:sub.rco
+
+
+|upgraded_traffic_light|mod60:inst|mod6:inst2|74161:inst|f74161:sub
+RCO <= 105.DB_MAX_OUTPUT_PORT_TYPE
+CLRN => 110.ACLR
+CLRN => 99.ACLR
+CLRN => 87.ACLR
+CLRN => 9.ACLR
+CLK => 110.CLK
+CLK => 99.CLK
+CLK => 87.CLK
+CLK => 9.CLK
+D => 113.IN0
+LDN => 117.IN0
+LDN => 77.IN1
+LDN => 86.IN1
+LDN => 98.IN1
+LDN => 108.IN1
+ENP => 106.IN0
+ENP => 96.IN0
+ENP => 89.IN0
+ENP => 79.IN0
+C => 101.IN0
+B => 91.IN0
+A => 76.IN0
+ENT => 82.DATAIN
+QD <= 110.DB_MAX_OUTPUT_PORT_TYPE
+QC <= 99.DB_MAX_OUTPUT_PORT_TYPE
+QB <= 87.DB_MAX_OUTPUT_PORT_TYPE
+QA <= 9.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|upgraded_traffic_light|FSM:inst4
+NS <= lpm_tff0:inst5.q
+cp => lpm_tff0:inst5.clock
+cp => lpm_tff0:inst.clock
+CO_60 => inst8.IN1
+CO_5 => inst9.IN1
+CO_5 => inst7.IN1
+EW <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+EN_60 <= lpm_tff0:inst.q
+EN_5 <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|upgraded_traffic_light|FSM:inst4|lpm_tff0:inst5
+clock => lpm_ff:lpm_ff_component.clock
+data => lpm_ff:lpm_ff_component.data[0]
+enable => lpm_ff:lpm_ff_component.enable
+q <= lpm_ff:lpm_ff_component.q[0]
+
+
+|upgraded_traffic_light|FSM:inst4|lpm_tff0:inst5|lpm_ff:lpm_ff_component
+data[0] => din[0].IN0
+clock => dffs[0].CLK
+enable => dffs[0].ENA
+aclr => ~NO_FANOUT~
+aset => ~NO_FANOUT~
+aload => ~NO_FANOUT~
+sclr => ~NO_FANOUT~
+sset => ~NO_FANOUT~
+sload => ~NO_FANOUT~
+q[0] <= dffs[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|upgraded_traffic_light|FSM:inst4|lpm_tff0:inst
+clock => lpm_ff:lpm_ff_component.clock
+data => lpm_ff:lpm_ff_component.data[0]
+enable => lpm_ff:lpm_ff_component.enable
+q <= lpm_ff:lpm_ff_component.q[0]
+
+
+|upgraded_traffic_light|FSM:inst4|lpm_tff0:inst|lpm_ff:lpm_ff_component
+data[0] => din[0].IN0
+clock => dffs[0].CLK
+enable => dffs[0].ENA
+aclr => ~NO_FANOUT~
+aset => ~NO_FANOUT~
+aload => ~NO_FANOUT~
+sclr => ~NO_FANOUT~
+sset => ~NO_FANOUT~
+sload => ~NO_FANOUT~
+q[0] <= dffs[0].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|upgraded_traffic_light|mod5:inst1
+QA <= 74161:inst.QA
+cp => 74161:inst.CLK
+EN => 74161:inst.ENP
+EN => 74161:inst.ENT
+QB <= 74161:inst.QB
+QC <= 74161:inst.QC
+CO <= 74161:inst.QC
+
+
+|upgraded_traffic_light|mod5:inst1|74161:inst
+clk => f74161:sub.clk
+ldn => f74161:sub.ldn
+clrn => f74161:sub.clrn
+enp => f74161:sub.enp
+ent => f74161:sub.ent
+d => f74161:sub.d
+c => f74161:sub.c
+b => f74161:sub.b
+a => f74161:sub.a
+qd <= f74161:sub.qd
+qc <= f74161:sub.qc
+qb <= f74161:sub.qb
+qa <= f74161:sub.qa
+rco <= f74161:sub.rco
+
+
+|upgraded_traffic_light|mod5:inst1|74161:inst|f74161:sub
+RCO <= 105.DB_MAX_OUTPUT_PORT_TYPE
+CLRN => 110.ACLR
+CLRN => 99.ACLR
+CLRN => 87.ACLR
+CLRN => 9.ACLR
+CLK => 110.CLK
+CLK => 99.CLK
+CLK => 87.CLK
+CLK => 9.CLK
+D => 113.IN0
+LDN => 117.IN0
+LDN => 77.IN1
+LDN => 86.IN1
+LDN => 98.IN1
+LDN => 108.IN1
+ENP => 106.IN0
+ENP => 96.IN0
+ENP => 89.IN0
+ENP => 79.IN0
+C => 101.IN0
+B => 91.IN0
+A => 76.IN0
+ENT => 82.DATAIN
+QD <= 110.DB_MAX_OUTPUT_PORT_TYPE
+QC <= 99.DB_MAX_OUTPUT_PORT_TYPE
+QB <= 87.DB_MAX_OUTPUT_PORT_TYPE
+QA <= 9.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|upgraded_traffic_light|mod5_converter:inst3
+convert_QA <= QA.DB_MAX_OUTPUT_PORT_TYPE
+QA => convert_QA.DATAIN
+QA => inst15.IN0
+QA => inst16.IN0
+convert_QB <= inst15.DB_MAX_OUTPUT_PORT_TYPE
+QB => inst15.IN1
+QB => inst16.IN1
+convert_QC <= inst16.DB_MAX_OUTPUT_PORT_TYPE
+QC => inst16.IN2
+
+

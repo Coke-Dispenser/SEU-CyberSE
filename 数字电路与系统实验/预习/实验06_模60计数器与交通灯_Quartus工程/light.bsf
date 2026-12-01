@@ -1,0 +1,225 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2010 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.1"))
+(symbol
+	(rect 16 16 144 304)
+	(text "light" (rect 5 0 25 12)(font "Arial" ))
+	(text "inst" (rect 8 272 25 284)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "LA" (rect 0 0 12 12)(font "Arial" ))
+		(text "LA" (rect 21 27 33 39)(font "Arial" ))
+		(line (pt 0 32)(pt 16 32)(line_width 1))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "LB" (rect 0 0 12 12)(font "Arial" ))
+		(text "LB" (rect 21 43 33 55)(font "Arial" ))
+		(line (pt 0 48)(pt 16 48)(line_width 1))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "LC" (rect 0 0 14 12)(font "Arial" ))
+		(text "LC" (rect 21 59 35 71)(font "Arial" ))
+		(line (pt 0 64)(pt 16 64)(line_width 1))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "LD" (rect 0 0 14 12)(font "Arial" ))
+		(text "LD" (rect 21 75 35 87)(font "Arial" ))
+		(line (pt 0 80)(pt 16 80)(line_width 1))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "HA" (rect 0 0 15 12)(font "Arial" ))
+		(text "HA" (rect 21 91 36 103)(font "Arial" ))
+		(line (pt 0 96)(pt 16 96)(line_width 1))
+	)
+	(port
+		(pt 0 112)
+		(input)
+		(text "HB" (rect 0 0 15 12)(font "Arial" ))
+		(text "HB" (rect 21 107 36 119)(font "Arial" ))
+		(line (pt 0 112)(pt 16 112)(line_width 1))
+	)
+	(port
+		(pt 0 128)
+		(input)
+		(text "HC" (rect 0 0 16 12)(font "Arial" ))
+		(text "HC" (rect 21 123 37 135)(font "Arial" ))
+		(line (pt 0 128)(pt 16 128)(line_width 1))
+	)
+	(port
+		(pt 0 144)
+		(input)
+		(text "QA" (rect 0 0 15 12)(font "Arial" ))
+		(text "QA" (rect 21 139 36 151)(font "Arial" ))
+		(line (pt 0 144)(pt 16 144)(line_width 1))
+	)
+	(port
+		(pt 0 160)
+		(input)
+		(text "QB" (rect 0 0 15 12)(font "Arial" ))
+		(text "QB" (rect 21 155 36 167)(font "Arial" ))
+		(line (pt 0 160)(pt 16 160)(line_width 1))
+	)
+	(port
+		(pt 0 176)
+		(input)
+		(text "QC" (rect 0 0 16 12)(font "Arial" ))
+		(text "QC" (rect 21 171 37 183)(font "Arial" ))
+		(line (pt 0 176)(pt 16 176)(line_width 1))
+	)
+	(port
+		(pt 0 192)
+		(input)
+		(text "EN_60" (rect 0 0 33 12)(font "Arial" ))
+		(text "EN_60" (rect 21 187 54 199)(font "Arial" ))
+		(line (pt 0 192)(pt 16 192)(line_width 1))
+	)
+	(port
+		(pt 0 208)
+		(input)
+		(text "EN_5" (rect 0 0 27 12)(font "Arial" ))
+		(text "EN_5" (rect 21 203 48 215)(font "Arial" ))
+		(line (pt 0 208)(pt 16 208)(line_width 1))
+	)
+	(port
+		(pt 0 224)
+		(input)
+		(text "NS" (rect 0 0 15 12)(font "Arial" ))
+		(text "NS" (rect 21 219 36 231)(font "Arial" ))
+		(line (pt 0 224)(pt 16 224)(line_width 1))
+	)
+	(port
+		(pt 0 240)
+		(input)
+		(text "EW" (rect 0 0 17 12)(font "Arial" ))
+		(text "EW" (rect 21 235 38 247)(font "Arial" ))
+		(line (pt 0 240)(pt 16 240)(line_width 1))
+	)
+	(port
+		(pt 128 32)
+		(output)
+		(text "NS_LB" (rect 0 0 34 12)(font "Arial" ))
+		(text "NS_LB" (rect 73 27 107 39)(font "Arial" ))
+		(line (pt 128 32)(pt 112 32)(line_width 1))
+	)
+	(port
+		(pt 128 48)
+		(output)
+		(text "NS_LC" (rect 0 0 35 12)(font "Arial" ))
+		(text "NS_LC" (rect 72 43 107 55)(font "Arial" ))
+		(line (pt 128 48)(pt 112 48)(line_width 1))
+	)
+	(port
+		(pt 128 64)
+		(output)
+		(text "NS_LD" (rect 0 0 35 12)(font "Arial" ))
+		(text "NS_LD" (rect 72 59 107 71)(font "Arial" ))
+		(line (pt 128 64)(pt 112 64)(line_width 1))
+	)
+	(port
+		(pt 128 80)
+		(output)
+		(text "NS_HA" (rect 0 0 36 12)(font "Arial" ))
+		(text "NS_HA" (rect 71 75 107 87)(font "Arial" ))
+		(line (pt 128 80)(pt 112 80)(line_width 1))
+	)
+	(port
+		(pt 128 96)
+		(output)
+		(text "NS_HB" (rect 0 0 36 12)(font "Arial" ))
+		(text "NS_HB" (rect 71 91 107 103)(font "Arial" ))
+		(line (pt 128 96)(pt 112 96)(line_width 1))
+	)
+	(port
+		(pt 128 112)
+		(output)
+		(text "NS_HC" (rect 0 0 37 12)(font "Arial" ))
+		(text "NS_HC" (rect 70 107 107 119)(font "Arial" ))
+		(line (pt 128 112)(pt 112 112)(line_width 1))
+	)
+	(port
+		(pt 128 128)
+		(output)
+		(text "EW_LA" (rect 0 0 36 12)(font "Arial" ))
+		(text "EW_LA" (rect 71 123 107 135)(font "Arial" ))
+		(line (pt 128 128)(pt 112 128)(line_width 1))
+	)
+	(port
+		(pt 128 144)
+		(output)
+		(text "EW_LB" (rect 0 0 36 12)(font "Arial" ))
+		(text "EW_LB" (rect 71 139 107 151)(font "Arial" ))
+		(line (pt 128 144)(pt 112 144)(line_width 1))
+	)
+	(port
+		(pt 128 160)
+		(output)
+		(text "EW_LC" (rect 0 0 37 12)(font "Arial" ))
+		(text "EW_LC" (rect 70 155 107 167)(font "Arial" ))
+		(line (pt 128 160)(pt 112 160)(line_width 1))
+	)
+	(port
+		(pt 128 176)
+		(output)
+		(text "EW_LD" (rect 0 0 37 12)(font "Arial" ))
+		(text "EW_LD" (rect 70 171 107 183)(font "Arial" ))
+		(line (pt 128 176)(pt 112 176)(line_width 1))
+	)
+	(port
+		(pt 128 192)
+		(output)
+		(text "EW_HA" (rect 0 0 38 12)(font "Arial" ))
+		(text "EW_HA" (rect 69 187 107 199)(font "Arial" ))
+		(line (pt 128 192)(pt 112 192)(line_width 1))
+	)
+	(port
+		(pt 128 208)
+		(output)
+		(text "EW_HB" (rect 0 0 38 12)(font "Arial" ))
+		(text "EW_HB" (rect 69 203 107 215)(font "Arial" ))
+		(line (pt 128 208)(pt 112 208)(line_width 1))
+	)
+	(port
+		(pt 128 224)
+		(output)
+		(text "EW_HC" (rect 0 0 40 12)(font "Arial" ))
+		(text "EW_HC" (rect 67 219 107 231)(font "Arial" ))
+		(line (pt 128 224)(pt 112 224)(line_width 1))
+	)
+	(port
+		(pt 128 240)
+		(output)
+		(text "NS_LA" (rect 0 0 34 12)(font "Arial" ))
+		(text "NS_LA" (rect 73 235 107 247)(font "Arial" ))
+		(line (pt 128 240)(pt 112 240)(line_width 1))
+	)
+	(drawing
+		(rectangle (rect 16 16 112 272)(line_width 1))
+	)
+)
