@@ -41,20 +41,27 @@
         const card = element('a', 'course');
         card.href = href(course.path);
         const icon = element('img');
-        icon.src = course.icon;
         icon.alt = '';
         icon.width = 104;
         icon.height = 104;
         icon.loading = 'lazy';
+        icon.decoding = 'async';
         icon.addEventListener('error', () => {
           const fallback = element('div', 'placeholder');
           fallback.innerHTML = folderSvg;
           icon.replaceWith(fallback);
         }, { once: true });
+        icon.src = course.icon;
         card.append(icon, element('span', 'course-label', course.name), element('span', 'course-meta', course.children.length ? course.children.length + ' 项' : '暂无资料'));
         grid.append(card);
       }
       content.replaceChildren(grid);
+      const visibleIcons = [...grid.querySelectorAll('img')].filter(icon => {
+        const bounds = icon.getBoundingClientRect();
+        return bounds.top < window.innerHeight && bounds.bottom > 0
+          && bounds.left < window.innerWidth && bounds.right > 0;
+      });
+      for (const icon of visibleIcons) icon.loading = 'eager';
       return;
     }
     const list = element('div', 'file-list');
