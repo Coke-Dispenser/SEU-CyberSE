@@ -39,34 +39,5 @@ git clone https://github.com/Coke-Dispenser/SEU-CyberSE.git
 cd SEU-CyberSE
 ```
 
-- 各课程独立使用，没有统一的构建或启动命令。
-- 数据结构作业集中在 `数据结构/04_作业/`。
-- 计组实验原项目适配 Quartus II 9.1sp2 Web Edition，请保留工程内部的相对路径。
-- 程序语言设计原项目使用 Qt 6.5.3、MinGW 64 bit、CMake。
-- 课程要求和作业内容可能随学年调整，请以当年的课程要求为准。
 
-## 网页导航
 
-静态课程浏览页面与维护工具统一位于 `page/`。首页按课程显示图标，进入课程后按文件夹逐层列出内容。可直接打开 `page/index.html` 本地预览。
-
-推送到 `main` 后，GitHub Actions 会自动更新文件目录并发布页面。本地预览前，也可以运行以下命令：
-
-```bash
-node page/scripts/build-catalog.mjs
-```
-
-课程名称和图标映射位于 `page/scripts/courses.json`。目录生成器只读取该列表中的课程文件夹，不会读取仓库外的本地资料。
-
-## 历史来源
-
-本仓库通过 `git subtree` 合并以下五个课程仓库，未使用 `--squash`，保留了各来源 `main` 分支的原始提交及作者信息。原独立仓库已删除，提交历史保存在本仓库中。
-
-| 当前目录 | 原仓库名称 |
-| --- | --- |
-| 密码学实验 | `SEU-Cryptography-Experiments` |
-| 数据结构/04_作业 | `SEU-DS-Homework` |
-| 计算机组成原理实验 | `SEU-CO-Experiments` |
-| 程序语言设计 | `SEU-LanguageCourseDesign-SalaryManagementSystem` |
-| 操作系统实验 | `SEU-OS-Homework` |
-
-旧提交中的路径仍为原仓库路径，课程前缀从合并提交开始出现，数据结构的作业分类从后续目录整理开始出现。
